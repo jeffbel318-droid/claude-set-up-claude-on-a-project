@@ -17,7 +17,7 @@ Without the deny rules, Claude could read `.env` and copy real secrets into its 
 ## Verification
 - [x] `npm test` (4 passing) and `npm run lint` (clean) both pass.
 - [x] `.claude/settings.json` is valid JSON.
-- [ ] `claude --version` runs; Claude Code is installed and signed in.
-- [ ] In a fresh session, `/memory` shows this project's `CLAUDE.md` as loaded.
-- [ ] `/permissions` lists the allow, ask and deny rules above.
-- [ ] Asking "How do I run the tests here?" gets `npm test` straight from CLAUDE.md.
+- [x] `claude --version` runs; Claude Code is installed and signed in.
+- [x] In a fresh session, `/memory` shows this project's `CLAUDE.md` as loaded.
+- [x] `/permissions` lists the allow, ask and deny rules above.
+- [x] Asking "How do I run the tests here?" gets `npm test` straight from CLAUDE.md.
